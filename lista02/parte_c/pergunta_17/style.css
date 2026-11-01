@@ -1,0 +1,12 @@
+nav {
+    display: flex;
+    justify-content: space-evenly;
+
+    background-color: #00539c;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}

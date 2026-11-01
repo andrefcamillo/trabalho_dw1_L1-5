@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card {
+    width: 240px;
+    height: 150px;
+
+    background-color: #00539c;
+    color: white;
+}

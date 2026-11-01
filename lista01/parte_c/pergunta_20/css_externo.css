@@ -1,0 +1,14 @@
+.card {
+    position: relative;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+.selo {
+    position: absolute;
+    top: 0; 
+    left: 0;
+    background-color: red;
+    color: white;
+    padding: 4px 8px;
+}

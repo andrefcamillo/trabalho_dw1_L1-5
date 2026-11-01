@@ -1,0 +1,18 @@
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.item {
+    flex-grow: 1;
+
+    height: 150px;
+
+    background-color: #00539c;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
