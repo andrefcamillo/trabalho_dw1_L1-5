@@ -13,3 +13,4 @@ Este repositório reúne as listas da disciplina. A lista 03 não possui ativida
   - [Enunciado em PDF](./lista04/exercicios.pdf)
   - [Código da parte prática](./lista04/parte_c/index.html)
 - [Lista 05](./lista05)
+- [Lista 06](./lista06)
